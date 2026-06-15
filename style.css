@@ -692,3 +692,131 @@
     top: 90px;
 
 }
+
+@media (max-width: 768px) {
+    .nav-bar {
+        position: static;
+        height: auto;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .biggest-container,
+    .biggest-container img {
+        height: 600px;
+    }
+
+    .biggest-container h1 {
+        font-size: 35px;
+        width: 90%;
+    }
+
+    .biggest-container h6 {
+        font-size: 18px;
+        width: 90%;
+        left: 5%;
+        text-align: center;
+    }
+
+    .welcome-box {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .welcome-box h3 {
+        font-size: 38px;
+    }
+
+    .welcome-box h6 {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .gallery-box img,
+    .gallery-box-two img {
+        width: 90%;
+    }
+
+    .review-cont {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .review-boxes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .review-card {
+        width: 90%;
+    }
+
+    .event-content {
+        margin-left: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .left-angle h3,
+    .left-angle p,
+    .left-angle a,
+    .right-angle img,
+    .last-image h5,
+    .cont-img {
+        position: static;
+        padding-left: 0;
+        left: 0;
+        top: 0;
+        text-align: center;
+    }
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .nav-links {
+        gap: 20px;
+    }
+
+    .biggest-container h1 {
+        font-size: 50px;
+    }
+
+    .biggest-container h6 {
+        font-size: 25px;
+        left: 10%;
+    }
+
+    .gallery-box,
+    .gallery-box-two,
+    .dining-box,
+    .music-box,
+    .address-and-hours,
+    .last-section {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+
+    .left-box,
+    .right-box,
+    .left-cont,
+    .right-cont,
+    .left-angle,
+    .right-angle {
+        width: 100%;
+        height: auto;
+        justify-content: center;
+    }
+
+    .review-boxes {
+        flex-wrap: wrap;
+    }
+
+    .address-and-hours {
+        gap: 50px;
+    }
+}
